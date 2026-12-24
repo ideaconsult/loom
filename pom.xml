@@ -98,14 +98,6 @@
 				<updatePolicy>always</updatePolicy>
 			</snapshots>
 		</repository>
-		<repository>
-			<id>mvnrepository</id>
-			<name>mvnrepository</name>
-			<url>https://mvnrepository.com/</url>
-			<snapshots>
-				<enabled>false</enabled>
-			</snapshots>
-		</repository>
   </repositories>
   <organization>
     <name>Ideaconsult Ltd</name>
@@ -188,7 +180,6 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <junit.version>[4.13.1,)</junit.version>
-    <!-- ambit.sf.net -->
     <ambit.version>4.1.0-SNAPSHOT</ambit.version>
     <!--  https://github.com/ideaconsult/i5 -->
     <i5.version>2.2.0-SNAPSHOT</i5.version>
